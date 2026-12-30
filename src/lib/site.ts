@@ -12,9 +12,9 @@ export const COMPANY = {
 } as const;
 
 /** Local format as printed on marketing material. */
-export const PHONE_DISPLAY = '0888 7888 808';
+export const PHONE_DISPLAY = '0858 7855 9011';
 /** E.164 without "+": Indonesian numbers drop the leading 0 after the 62 country code. */
-export const PHONE_E164 = '628887888808';
+export const PHONE_E164 = '6285878559011';
 export const PHONE_TEL = `tel:+${PHONE_E164}`;
 
 export const EMAIL = 'info@retaba.co.id';
