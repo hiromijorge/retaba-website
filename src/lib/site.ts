@@ -28,6 +28,7 @@ export const PAGE_LABELS: Record<string, string> = {
   '/about': 'Tentang Kami',
   '/services': 'Layanan',
   '/menu': 'Menu',
+  '/contoh-menu': 'Contoh Menu',
   '/clients': 'Klien',
   '/gallery': 'Galeri',
   '/contact': 'Kontak',
